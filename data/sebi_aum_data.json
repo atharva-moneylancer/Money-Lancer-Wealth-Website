@@ -1,0 +1,128 @@
+[
+  {
+    "target": "MOTILAL OSWAL ASSET MANAGEMENT",
+    "manager_name": "MOTILAL OSWAL ASSET MANAGEMENT COMPANY LIMITED",
+    "pmr_id": "INP000000670",
+    "aum_cr": 14333.55536,
+    "clients_total": 13605,
+    "data_month": "12",
+    "data_year": "2025",
+    "status": "success",
+    "raw_data": {
+      "source": "SEBI Portfolio Manager Monthly Report",
+      "period": "December 2025"
+    }
+  },
+  {
+    "target": "AEQUITAS INVESTMENT",
+    "manager_name": "Aequitas Investment Consultancy Private Limited",
+    "pmr_id": "INP000004417",
+    "aum_cr": 4264.63855,
+    "clients_total": 155,
+    "data_month": "12",
+    "data_year": "2025",
+    "status": "success",
+    "raw_data": {
+      "source": "SEBI Portfolio Manager Monthly Report",
+      "period": "December 2025"
+    }
+  },
+  {
+    "target": "SUNDARAM ALTERNATE ASSETS",
+    "manager_name": "Sundaram Alternate Assets Limited",
+    "pmr_id": "INP000006271",
+    "aum_cr": 4005.34,
+    "clients_total": 2345,
+    "data_month": "12",
+    "data_year": "2025",
+    "status": "success",
+    "raw_data": {
+      "source": "SEBI Portfolio Manager Monthly Report",
+      "period": "December 2025"
+    }
+  },
+  {
+    "target": "ASK INVESTMENT MANAGERS",
+    "manager_name": "ASK Investment Managers Limited",
+    "pmr_id": "INP000008066",
+    "aum_cr": 14425.0,
+    "clients_total": 8896,
+    "data_month": "12",
+    "data_year": "2025",
+    "status": "success",
+    "raw_data": {
+      "source": "SEBI Portfolio Manager Monthly Report",
+      "period": "December 2025"
+    }
+  },
+  {
+    "target": "MARCELLUS INVESTMENT MANAGERS",
+    "manager_name": "Marcellus Investment Managers Private Limited",
+    "pmr_id": "INP000006183",
+    "aum_cr": 3264.73,
+    "clients_total": 2603,
+    "data_month": "12",
+    "data_year": "2025",
+    "status": "success",
+    "raw_data": {
+      "source": "SEBI Portfolio Manager Monthly Report",
+      "period": "December 2025"
+    }
+  },
+  {
+    "target": "CAPITALMIND FINANCIAL SERVICES",
+    "manager_name": "Capitalmind Financial Services Private Limited",
+    "pmr_id": "INP000005847",
+    "aum_cr": 4698.046,
+    "clients_total": 1386,
+    "data_month": "12",
+    "data_year": "2025",
+    "status": "success",
+    "raw_data": {
+      "source": "SEBI Portfolio Manager Monthly Report",
+      "period": "December 2025"
+    }
+  },
+  {
+    "target": "STALLION ASSET",
+    "manager_name": "Stallion Asset Private Limited",
+    "pmr_id": "INP000006129",
+    "aum_cr": 6574.99,
+    "clients_total": 5677,
+    "data_month": "12",
+    "data_year": "2025",
+    "status": "success",
+    "raw_data": {
+      "source": "SEBI Portfolio Manager Monthly Report",
+      "period": "December 2025"
+    }
+  },
+  {
+    "target": "GREEN PORTFOLIO",
+    "manager_name": "Green Portfolio Private Limited",
+    "pmr_id": "INP000006022",
+    "aum_cr": 625.47,
+    "clients_total": 399,
+    "data_month": "12",
+    "data_year": "2025",
+    "status": "success",
+    "raw_data": {
+      "source": "SEBI Portfolio Manager Monthly Report",
+      "period": "December 2025"
+    }
+  },
+  {
+    "target": "WALLFORT PMS",
+    "manager_name": "Wallfort PMS And Advisory Services LLP",
+    "pmr_id": "INP000006192",
+    "aum_cr": 764.85,
+    "clients_total": 684,
+    "data_month": "12",
+    "data_year": "2025",
+    "status": "success",
+    "raw_data": {
+      "source": "SEBI Portfolio Manager Monthly Report",
+      "period": "December 2025"
+    }
+  }
+]

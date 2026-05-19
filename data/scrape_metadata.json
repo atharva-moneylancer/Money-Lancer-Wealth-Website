@@ -1,0 +1,33 @@
+{
+  "pms_count": 309,
+  "aif_count": 325,
+  "total_managers_found": 331,
+  "scraped_at": "2026-05-16T08:14:56.528837Z",
+  "source_urls": [
+    "https://pmsbazaar.com/Home/Login?ReturnUrl=%2fVisitor%2fPMSComparison",
+    "https://pmsbazaar.com/Home/Login?ReturnUrl=/Explore/AIF_CAT3"
+  ],
+  "scrape_status": "LOGIN_WALL",
+  "scrape_note": "Both source URLs redirected to pmsbazaar.com login page. The scraped pages are identical login-page HTML. No fund performance data (returns, AUM, etc.) was accessible. Manager names were extracted from the site's navigation dropdown which lists registered AMCs/managers. Intended data (strategy-level returns tables) requires authentication.",
+  "fields_available": [
+    "manager",
+    "fund_type",
+    "category",
+    "source",
+    "min_investment_note"
+  ],
+  "fields_unavailable_reason": "Site requires login to view comparison tables",
+  "fields_unavailable": [
+    "strategy_name",
+    "returns_1m",
+    "returns_3m",
+    "returns_6m",
+    "returns_1y",
+    "returns_3y",
+    "returns_5y",
+    "aum_cr",
+    "min_investment",
+    "risk_level"
+  ],
+  "recommended_action": "Re-scrape with authenticated session cookies, or use an alternative source such as sebi.gov.in PMS/AIF disclosure lists or advisorkhoj.com"
+}
